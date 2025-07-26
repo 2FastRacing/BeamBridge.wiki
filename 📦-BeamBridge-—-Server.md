@@ -37,7 +37,7 @@ BeamBridge/
 
 ### 1. Extract Files
 
-Extract the contents of `BeamBridge.zip` into your BeamMP server directory (e.g. `D:\BeamMP\MyServer\`).
+Extract the contents of `BeamBridge.zip` anywhere on the same machine your beam servers operate.
 
 ---
 
