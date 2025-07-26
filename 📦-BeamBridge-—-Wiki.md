@@ -1,4 +1,3 @@
-```
 # 🔗 BeamBridge
 
 **BeamBridge** is a universal RCON bridge for BeamMP servers that allows remote execution of console commands via tools like [IceCon](https://github.com/BeamMP/IceCon). It supports:
@@ -169,4 +168,3 @@ You are free to use and modify BeamBridge, but **you may not sell it**.
 ---
 
 > 💡 Tip: You can run multiple servers using multiple copies of `wrapper.js` — each with its own name, port, and directory.
-```
