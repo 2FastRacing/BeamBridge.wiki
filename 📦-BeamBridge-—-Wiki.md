@@ -41,25 +41,14 @@ Extract the contents of `BeamBridge.zip` into your BeamMP server directory (e.g.
 
 ---
 
-### 2. Enable the Plugin
-
-Edit your `ServerConfig.toml` or `Config.toml`:
-
-```toml
-[Plugins]
-"BeamBridge-Server" = true
-```
-
----
-
 ### 3. Configure `wrapper.js`
 
 Open `wrapper.js` and modify the top variables:
 
 ```js
 const BRIDGE_HOST = '127.0.0.1';       // IP of the central bridge service
-const BRIDGE_PORT = 29282;            // Port the bridge service listens on
-const SERVER_NAME = 'Development01';  // Used in console log output
+const BRIDGE_PORT = 29292;            // Port the bridge service listens on
+const SERVER_NAME = 'MyServer1';  // Used in console log output
 ```
 
 Each BeamMP server should use a unique `SERVER_NAME`.
@@ -101,22 +90,20 @@ ce say Hello from IceCon!
 
 ### 🔐 Change RCON Password
 
-If using the Lua JSON-based version, edit `main.lua`:
+edit `main.lua`:
 
 ```lua
 if password ~= "secret123" then
 ```
 
-If using socket mode via wrapper, the bridge service handles authentication.
-
 ---
 
 ### 🌐 Change Port
 
-Edit both the `wrapper.js` and bridge service config to use a different port:
+Edit both the `wrapper.js` and bridge service config to use the same port:
 
 ```js
-const BRIDGE_PORT = 29282;
+const BRIDGE_PORT = 29292;
 ```
 
 ### 🖥 Change Server Name (for logging)
@@ -149,14 +136,7 @@ Start the RCON bridge before running `startServer.bat`.
 
 ### ⚠️ IceCon connected, but no output?
 
-> Some BeamMP commands don’t return visible output via RCON.
-
-Try commands like:
-
-```
-status
-ce say Hello!
-```
+> BeamBridge commands don’t return visible output via RCON.
 
 ---
 
